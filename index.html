@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GoalRush 24</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Écran d'accueil -->
+<div id="startScreen">
+    <h1 id="gameTitle">GoalRush 24</h1>
+    <button id="startBtn">Jouer</button>
+</div>
+
+<!-- Sélection équipe -->
+<div id="teamSelect" style="display:none;">
+    <h2>Choisis ton équipe</h2>
+    <div id="teamButtons"></div>
+</div>
+
+<!-- Jeu -->
+<div id="gameWrap" style="display:none;">
+    <canvas id="gameCanvas" width="1200" height="700"></canvas>
+    <div id="ui">
+        <div id="score">0 - 0</div>
+        <div id="timer">00:00</div>
+    </div>
+    <div id="controls">
+        <div class="btn" id="passBtn">A : Passe</div>
+        <div class="btn" id="lobBtn">A+D : Lob</div>
+        <div class="btn" id="deepPassBtn">C : Passe Profonde</div>
+        <div class="btn" id="crossBtn">D : Centre</div>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+  </html>
